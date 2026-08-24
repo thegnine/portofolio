@@ -1,0 +1,6 @@
+{
+  "name": "Yonni Andrianto - Portofolio Profesional",
+  "description": "Website portofolio profesional interaktif untuk Yonni Andrianto dengan fitur bilingual (ID/EN), panel admin kustom, dan manajemen karir serta karya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
